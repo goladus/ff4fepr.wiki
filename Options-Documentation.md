@@ -1,4 +1,6 @@
-### Add Spells to Weapons 
+Incomplete options documentation.  Priority is on the options that are less self-explanatory.
+
+### Add Spells to Weapons
 option: `--add-spells-to-weapons <argument string>`
 
 This option adds spells to weapons, which can be casted by using them in the same way you use the Flame Spear or the Stardust Rod in the original game.  The format of the argument string is a comma-delimited list of Weapon/Spell combinations.  Each weapon/spell combination uses the following format:  `<WeaponName>=<SpellName>:<VisualName>:<SpellPower>`.
