@@ -67,6 +67,45 @@ $ ff4fe-post-randomizer fepr-test.smc --dual-wield Edward,Cid
 0x7aa40 0x8e (142) -> 0xce (206)
 ```
 
+### Replace Commandset
+option: `--replace-commandset <character>:<cmd1>,<cmd2>,...<cmd5>`
+
+This option replaces the entire commandset for the specified character.  Menu commands are specified here: [Battle Commands](https://github.com/goladus/ff4fepr/blob/master/ff4fepr/resources/battle-commands.yml)  Example:
+
+```
+$ ff4fe-post-randomizer fepr-test.smc --replace-commandset DKCecil=Fight,Dark,Dart,Item
+0x9fd55 0x0 (0) -> 0x0 (0)
+0x9fd56 0x5 (5) -> 0x5 (5)
+0x9fd57 0x1 (1) -> 0x16 (22)
+0x9fd58 0xff (255) -> 0x1 (1)
+0x9fd59 0xff (255) -> 0xff (255)
+```
+
+Valid character names are from the following list (note that I have not thoroughly tested each of these.  I suspect some slots such as BaronYang and ZotRosa are not used in Free Enterprise, but I have not tested thoroughly).
+
+```
+DKCecil
+Kain
+KidRydia
+Tellah
+Edward
+Rosa
+Yang
+Palom
+Porom
+Tellah2
+PaladinCecil
+Tellah3
+BaronYang
+Cid
+ZotKain
+ZotRosa
+Rydia
+Edge
+FuSoYa
+GiantKain
+```
+
 ### Shuffle Weapon Attack Power
 option: `--shuffle-weaponatk <categories>`
 
