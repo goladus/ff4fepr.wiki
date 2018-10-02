@@ -13,7 +13,7 @@ $ ff4fe-post-randomizer FreeEnterprise-J2KCTSBE3X2Y2Z-FEPRTEST.smc --add-spells-
 0x79077 0x1 (1) -> 0x2 (2)
 0x7d4e7 0x48 (72) -> 0xa6 (166)
 ```
-You can see that 3 offsets are modified.  Two are changed from spell 72 to spell 166.  You can see that 72 corresponds to the Rod effect in the [spells list](https://github.com/goladus/ff4fepr/blob/master/ff4fepr/resources/spells.yml)](0-indexed list), and 166 corresponds to MegaNuke.  The Rod has SpellPower 1 by default, so we are increasing it to 2.
+You can see that 3 offsets are modified.  Two are changed from spell 72 to spell 166.  You can see that 72 corresponds to the Rod effect in the [spells list](https://github.com/goladus/ff4fepr/blob/master/ff4fepr/resources/spells.yml)(0-indexed list), and 166 corresponds to MegaNuke.  The Rod has SpellPower 1 by default, so we are increasing it to 2.
 
 To use a different visual, you can pick a different spell name.  (Currently only spell names work, there may be additional visual effects but I have not indexed them at this time).  For example:
 
@@ -45,7 +45,7 @@ option: `--shuffle-weaponatk <categories>`
 
 This option shuffles weapon attack power within the specified categories.  This option currently uses these item categories: [item-categories.yml](https://github.com/goladus/ff4fepr/blob/master/ff4fepr/resources/item-categories.yml).
 
-For example, this command shuffles the attack power of all spears with each other.  You can see the `White Spear` (109) attack power is reduced to 66 (equivalent to `Flame Spear`), while the humble `spear` was bumped all the way to 109.
+For example, this command shuffles the attack power of all spears with each other.  You can see the **White Spear** (109) attack power is reduced to 66 (equivalent to **Flame Spear**), while the humble **Spear** was bumped all the way to 109.
 ```
 $ ff4fe-post-randomizer fepr-test.smc --shuffle-weaponatk spears
 0x79219 0x9 (9) -> 0x6d (109)
@@ -66,4 +66,18 @@ $ ff4fe-post-randomizer fepr-test.smc --shuffle-weaponatk harps,stars
 0x79309 0x50 (80) -> 0x28 (40)
 0x79321 0x8 (8) -> 0x50 (80)
 0x79329 0x12 (18) -> 0x8 (8)
+```
+
+### Vary Weapon Attack Power
+option: `--vary-weaponatk SPEC`
+
+This option randomizes weapon attack power within a specified range of the original value, for the given weapon categories.  The format is `--vary-weaponatk '<low>,<high>:<weaponcategory1>,<weaponcategory2>'`
+
+This example adjusts the attack power of harps and stars in a range of -5 to 5.
+```
+$ ff4fe-post-randomizer fepr-test.smc --vary-weaponatk='-5,5:harps,stars'
+0x79301 0x28 (40) -> 0x29 (41)
+0x79309 0x50 (80) -> 0x4d (77)
+0x79321 0x8 (8) -> 0x4 (4)
+0x79329 0x12 (18) -> 0xd (13)
 ```
