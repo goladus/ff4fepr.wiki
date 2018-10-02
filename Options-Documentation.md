@@ -47,21 +47,6 @@ option: `--dual-wield <char1>,<char2>...`
 
 Enables dual wield for the specified list of characters.  Valid character names for this command come from the [Character Starting Stats](https://github.com/goladus/ff4fepr/wiki/Character-Lists#starting-stats) list.
 
-```
-DKCecil
-Kain
-Rydia
-Tellah
-Edward
-Rosa
-Yang
-Palom
-Porom
-PaladinCecil
-Cid
-Edge
-FuSoYa
-```
 Example: Allow Edward and Cid to hold a weapon in both hands. (Note that 2-handed weapons, like Harps and Hammers, still require 2 hands to wield)
 ```
 $ ff4fe-post-randomizer fepr-test.smc --dual-wield Edward,Cid
