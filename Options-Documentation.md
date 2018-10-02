@@ -39,3 +39,31 @@ $ ff4fe-post-randomizer FreeEnterprise-J2KCTSBE3X2Y2Z-FEPRTEST.smc --add-spells-
 0x7d4f8 0x0 (0) -> 0x7d (125)
 ```
 This adds the 'Comet' effect to Cecil's Black Sword, and uses Zeromus's "Black Hole" spell visual.
+
+### Shuffle Weapon Attack Power
+option: `--shuffle-weaponatk <categories>`
+
+This option shuffles weapon attack power within the specified categories.  This option currently uses these item categories: [item-categories.yml](https://github.com/goladus/ff4fepr/blob/master/ff4fepr/resources/item-categories.yml).
+
+For example, this command shuffles the attack power of all spears with each other.  You can see the `White Spear` (109) attack power is reduced to 66 (equivalent to `Flame Spear`), while the humble `spear` was bumped all the way to 109.
+```
+$ ff4fe-post-randomizer fepr-test.smc --shuffle-weaponatk spears
+0x79219 0x9 (9) -> 0x6d (109)
+0x79221 0x37 (55) -> 0x5c (92)
+0x79229 0x42 (66) -> 0x37 (55)
+0x79231 0x4d (77) -> 0x63 (99)
+0x79239 0x63 (99) -> 0x58 (88)
+0x79241 0x6d (109) -> 0x42 (66)
+0x79249 0x58 (88) -> 0x9 (9)
+0x79251 0x5c (92) -> 0x4d (77)
+```
+
+The categories are inclusive, so if you add two categories the attack powers are all shuffled with each other.  Here's Edward's Dreamer Harp getting the 80 attack power of Edge's Ninja Star:
+
+```
+$ ff4fe-post-randomizer fepr-test.smc --shuffle-weaponatk harps,stars
+0x79301 0x28 (40) -> 0x12 (18)
+0x79309 0x50 (80) -> 0x28 (40)
+0x79321 0x8 (8) -> 0x50 (80)
+0x79329 0x12 (18) -> 0x8 (8)
+```
