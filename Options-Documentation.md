@@ -45,7 +45,7 @@ This adds the 'Comet' effect to Cecil's Black Sword, and uses Zeromus's "Black H
 ### Enable Dual Wield
 option: `--dual-wield <char1>,<char2>...`
 
-Enables dual wield for the specified list of characters.  Valid character names for this command come from the following list:
+Enables dual wield for the specified list of characters.  Valid character names for this command come from the [Character Starting Stats](https://github.com/goladus/ff4fepr/wiki/Character-Lists#starting-stats) list.
 
 ```
 DKCecil
@@ -83,30 +83,7 @@ $ ff4fe-post-randomizer fepr-test.smc --replace-commandset DKCecil=Fight,Dark,Da
 0x9fd59 0xff (255) -> 0xff (255)
 ```
 
-Valid character names are from the following list (note that I have not thoroughly tested each of these.  I suspect some slots such as BaronYang and ZotRosa are not used in Free Enterprise, but I have not tested thoroughly).
-
-```
-DKCecil
-Kain
-KidRydia
-Tellah
-Edward
-Rosa
-Yang
-Palom
-Porom
-Tellah2
-PaladinCecil
-Tellah3
-BaronYang
-Cid
-ZotKain
-ZotRosa
-Rydia
-Edge
-FuSoYa
-GiantKain
-```
+Valid character names are from the [character joins](https://github.com/goladus/ff4fepr/wiki/Character-Lists#character-joins) list (note that I have not thoroughly tested each of these.  I suspect some slots such as BaronYang and ZotRosa are not used in Free Enterprise, but I have not tested thoroughly).
 
 ### Restore Japanese Drop (and Steal) Tables for Monsters
 option: `--restore-j-drops`
