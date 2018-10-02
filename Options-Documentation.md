@@ -108,6 +108,11 @@ FuSoYa
 GiantKain
 ```
 
+### Restore Japanese Drop (and Steal) Tables for Monsters
+option: `--restore-j-drops`
+
+This option restores the drop tables to the original items from the Japanese game.
+
 ### Shuffle Weapon Attack Power
 option: `--shuffle-weaponatk <categories>`
 
