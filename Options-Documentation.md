@@ -40,6 +40,33 @@ $ ff4fe-post-randomizer FreeEnterprise-J2KCTSBE3X2Y2Z-FEPRTEST.smc --add-spells-
 ```
 This adds the 'Comet' effect to Cecil's Black Sword, and uses Zeromus's "Black Hole" spell visual.
 
+### Enable Dual Wield
+option: `--dual-wield <char1>,<char2>...`
+
+Enables dual wield for the specified list of characters.  Valid character names for this command come from the following list:
+
+```
+DKCecil
+Kain
+Rydia
+Tellah
+Edward
+Rosa
+Yang
+Palom
+Porom
+PaladinCecil
+Cid
+Edge
+FuSoYa
+```
+Example: Allow Edward and Cid to hold a weapon in both hands. (Note that 2-handed weapons, like Harps and Hammers, still require 2 hands to wield)
+```
+$ ff4fe-post-randomizer fepr-test.smc --dual-wield Edward,Cid
+0x7a980 0x85 (133) -> 0xc5 (197)
+0x7aa40 0x8e (142) -> 0xce (206)
+```
+
 ### Shuffle Weapon Attack Power
 option: `--shuffle-weaponatk <categories>`
 
