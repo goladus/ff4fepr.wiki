@@ -17,5 +17,27 @@ FuSoYa
 ```
 
 ### Character Joins
-This list is for each time a character joins the party.
+This list is for each time a character joins the party and is used for battle menus.
 
+```
+DKCecil
+Kain
+KidRydia
+Tellah
+Edward
+Rosa
+Yang
+Palom
+Porom
+Tellah2
+PaladinCecil
+Tellah3
+BaronYang
+Cid
+ZotKain
+ZotRosa
+Rydia
+Edge
+FuSoYa
+GiantKain
+```
