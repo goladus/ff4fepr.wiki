@@ -113,6 +113,13 @@ option: `--restore-j-drops`
 
 This option restores the drop tables to the original items from the Japanese game.
 
+### Set Starting Stats for Characters
+option: `--set-char-stats <char stats specification>`
+
+This option allows character starting stats to be changed.  The format is `<CharName1>:<Stat1>=<Value>,<Stat2>=<Value>.<CharName2>:<Stat1>=<Value>...`.  This is kind of ugly so I might try to improve it when I get the chance.
+
+
+
 ### Shuffle Weapon Attack Power
 option: `--shuffle-weaponatk <categories>`
 
