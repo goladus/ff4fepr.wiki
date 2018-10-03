@@ -20,7 +20,7 @@ ff4fe-post-randomizer [-s<seed-string>] [<various options and flags>] [-v] --app
 
 Given there are a great many options and the command lines can get very long, a script can be helpful.
 
-### Creating a randomizer script.
+### Creating a randomizer script (optional).
 
 Create a file named `randomization-set-1.sh` and add:
 ```
