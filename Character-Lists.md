@@ -17,7 +17,7 @@ FuSoYa
 ```
 
 ### Character Joins
-This list is for each time a character joins the party and is used for battle menus.
+This list is for each time a character joins the party and is used for battle menus.  I don't believe Free Enterprise uses all of these slots, but I have not tested thoroughly.
 
 ```
 DKCecil
