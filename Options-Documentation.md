@@ -54,6 +54,110 @@ $ ff4fe-post-randomizer fepr-test.smc --dual-wield Edward,Cid
 0x7aa40 0x8e (142) -> 0xce (206)
 ```
 
+### Randomize Spell Progression
+option: `--randomize-learned <spellset>,<spellset>...`
+
+Randomizes learned spells.  The chance to learn a spell each level is 1 in (1.5 * original-level).  The progression is fixed for the seed and max level is 70. 
+
+```
+$ ff4fe-post-randomizer fepr-test.smc --randomize-learned palom-black,rydia-black,porom-white,rosa-white -v -s SPLTEST --apply | tail
+0x7c7a1 0x1f (31) -> 0x31 (49)
+0x7c7a3 0x21 (33) -> 0x46 (70)
+0x7c7a5 0x26 (38) -> 0x46 (70)
+0x7c7a7 0x28 (40) -> 0xb (11)
+0x7c7a9 0x2c (44) -> 0x31 (49)
+0x7c7ab 0x30 (48) -> 0x46 (70)
+0x7c7ad 0x34 (52) -> 0x46 (70)
+0x7c7af 0x38 (56) -> 0x46 (70)
+writing to file: fepr-test-prSPLTEST.smc
+Wrote fepr-test-prSPLTEST.smc
+```
+
+That resulted in the following progressions:
+(retrieved with `ff4fe-post-randomizer fepr-test-prSPLTEST.smc --dump-learned`
+```
+- rydia-black:
+  - [13, Ice-1*]
+  - [2, Lit-1*]
+  - [15, Sleep*]
+  - [8, Venom*]
+  - [10, Warp*]
+  - [40, Toad*]
+  - [28, Stop*]
+  - [2, Piggy*]
+  - [40, Virus*]
+  - [70, Psych*]
+  - [70, Drain*]
+  - [12, Ice-3*]
+  - [27, Fire3*]
+  - [70, Lit-3*]
+  - [15, Quake*]
+  - [2, Stone*]
+  - [35, Weak*]
+  - [7, Fatal*]
+  - [30, Nuke*]
+  - [41, Meteo*]
+- rosa-white:
+  - [14, Life1*]
+  - [11, Armor*]
+  - [23, Cure2*]
+  - [53, Mute*]
+  - [52, Heal*]
+  - [15, Bersk*]
+  - [47, Blink*]
+  - [11, Charm*]
+  - [11, Shell*]
+  - [24, Cure3*]
+  - [12, Size*]
+  - [11, Dispel*]
+  - [20, Fast*]
+  - [33, Float*]
+  - [53, Wall*]
+  - [30, Cure4*]
+  - [70, Life2*]
+  - [31, White*]
+- palom-black:
+  - [25, Ice-2*]
+  - [11, Piggy*]
+  - [11, Fire2*]
+  - [17, Lit-2*]
+  - [70, Stop*]
+  - [54, Virus*]
+  - [41, Toad*]
+  - [70, Quake*]
+  - [42, Drain*]
+  - [24, Warp*]
+  - [11, Ice-3*]
+  - [22, Fire3*]
+  - [37, Lit-3*]
+  - [21, Stone*]
+  - [70, Psych*]
+  - [11, Fatal*]
+  - [11, Weak*]
+  - [11, Meteo*]
+  - [70, Nuke*]
+- porom-white:
+  - [34, Life1*]
+  - [30, Armor*]
+  - [51, Cure2*]
+  - [16, Mute*]
+  - [11, Bersk*]
+  - [11, Exit*]
+  - [60, Heal*]
+  - [25, Blink*]
+  - [50, Charm*]
+  - [55, Shell*]
+  - [11, Size*]
+  - [49, Dispel*]
+  - [70, Cure3*]
+  - [70, Fast*]
+  - [11, Float*]
+  - [49, Wall*]
+  - [70, Cure4*]
+  - [70, White*]
+  - [70, Life2*]
+```
+
 ### Replace Commandset
 option: `--replace-commandset <character>:<cmd1>,<cmd2>,...<cmd5>`
 
