@@ -68,7 +68,7 @@ $ ff4fe-post-randomizer fepr-test.smc --replace-commandset DKCecil=Fight,Dark,Da
 0x9fd59 0xff (255) -> 0xff (255)
 ```
 
-Valid character names are from the [character joins](https://github.com/goladus/ff4fepr/wiki/Character-Lists#character-joins) list (note that I have not thoroughly tested each of these.  I suspect some slots such as BaronYang and ZotRosa are not used in Free Enterprise, but I have not tested thoroughly).
+Valid character names are from the [Character Joins](https://github.com/goladus/ff4fepr/wiki/Character-Lists#character-joins) list (note that I have not thoroughly tested each of these.  I suspect some slots such as BaronYang and ZotRosa are not used in Free Enterprise, but I have not tested thoroughly).
 
 ### Restore Japanese Drop (and Steal) Tables for Monsters
 option: `--restore-j-drops`
@@ -79,8 +79,6 @@ This option restores the drop tables to the original items from the Japanese gam
 option: `--set-char-stats <char stats specification>`
 
 This option allows character starting stats to be changed.  The format is `<CharName1>:<Stat1>=<Value>,<Stat2>=<Value>.<CharName2>:<Stat1>=<Value>...`.  This is kind of ugly so I might try to improve it when I get the chance.
-
-
 
 ### Shuffle Weapon Attack Power
 option: `--shuffle-weaponatk <categories>`
