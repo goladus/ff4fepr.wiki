@@ -45,9 +45,9 @@ Then, you can create seeds using that script:
 
 ```
 $ for seed in MYSEED{1,2,3,4,5} 
-do 
-    ./randomization-set-1.sh fepr-test.smc -s${seed} -v -a | tail -3 
-done
+> do 
+>     ./randomization-set-1.sh fepr-test.smc -s${seed} -v -a | tail -3 
+> done
 0x7984a 0xda (218) -> 0x5a (90)
 writing to file: fepr-test-prMYSEED1.smc
 Wrote fepr-test-prMYSEED1.smc
