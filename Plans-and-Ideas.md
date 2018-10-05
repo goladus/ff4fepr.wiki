@@ -1,8 +1,8 @@
 Here's an incomplete list of features I'd like to implement.  Several of them were taken directly from the FE Discord channel.
 
-- [ ] Change Black Robe Stat Bonus from Will to Wisdom
-- [ ] Add post-60 HP growth for Yang
-- [ ] Evaluate later game stat growths for Cecil
+- [ ] Change Black Robe Stat Bonus from Will to Wisdom.
+- [ ] Add post-60 HP growth for Yang.
+- [ ] Evaluate later game stat growths for Dark Knight Cecil.
 - [ ] Add more sophisticated algorithms for randomization of spell progression.
 - [ ] Experiment increasing or decreasing XP rates on enemies in combination with existing X flags.
 - [ ] Add random status effects to boss melee attacks.
